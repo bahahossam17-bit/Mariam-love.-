@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#210a13">
+  <title>إلى مريوم ❤️ | بداية سنة جديدة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <header class="top">
+    <span class="heart">♥</span>
+    <span>MADE WITH LOVE</span>
+    <span class="heart">♥</span>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="flower">🌹</div>
+
+      <p class="small-title">A SPECIAL GIFT FOR</p>
+
+      <h1>مريوم <span>❤😘</span></h1>
+
+      <p class="subtitle">
+        حكاية جميلة لا تنتهي مع نهاية السنة...
+      </p>
+
+      <div class="year">
+        <span>2026</span>
+        <i>♥</i>
+        <span>2027</span>
+      </div>
+
+      <button class="main-btn" onclick="scrollToSection('letter')">
+        افتحي هديتك ❤️
+      </button>
+
+      <div class="scroll">اكتشفي المفاجأة ↓</div>
+    </section>
+
+    <section class="section" id="letter">
+      <p class="small-title">A LETTER FOR YOU</p>
+      <h2>رسالة من القلب 💌</h2>
+
+      <p class="description">
+        في آخر أيام السنة، حبيت أسيبلك حاجة تفضل معاكي...
+      </p>
+
+      <div class="envelope" id="envelope" onclick="openEnvelope()">
+        <div class="envelope-icon">💌</div>
+        <span>اضغطي هنا لفتح الرسالة</span>
+      </div>
+
+      <div class="message-box hidden" id="firstMessage">
+        <div class="rose">🌹</div>
+        <h3>إلى مريم ❤️</h3>
+        <p id="firstText"></p>
+        <span class="signature">بكل الحب ❤️</span>
+      </div>
+    </section>
+
+    <section class="section wishes">
+      <p class="small-title">MY WISH FOR YOU</p>
+      <h2>أمنيتي للسنة الجديدة ✨</h2>
+
+      <div class="wish-card">
+        <div class="stars-icon">✨</div>
+        <p>
+          أتمنى تكون سنتك كلها فرحة وراحة بال،
+          وتفضلي دايماً محاطة بكل حاجة حلوة.
+        </p>
+        <div class="wish-heart">♥</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="small-title">A LITTLE SURPRISE</p>
+      <h2>لسه في مفاجأة تانية 🎁</h2>
+
+      <button class="main-btn" onclick="showSecondMessage()">
+        اكتشفي المفاجأة ❤️
+      </button>
+
+      <div class="message-box hidden" id="secondMessage">
+        <div class="rose">💗</div>
+        <h3>رسالة تانية ليكي</h3>
+        <p id="secondText"></p>
+        <span class="signature">إلى مريوم ❤😘</span>
+      </div>
+    </section>
+
+    <section class="section countdown-section">
+      <p class="small-title">COUNTDOWN TO 2027</p>
+      <h2>بداية سنة جديدة 🎆</h2>
+
+      <div class="countdown">
+        <div><strong id="days">00</strong><span>يوم</span></div>
+        <div><strong id="hours">00</strong><span>ساعة</span></div>
+        <div><strong id="minutes">00</strong><span>دقيقة</span></div>
+        <div><strong id="seconds">00</strong><span>ثانية</span></div>
+      </div>
+
+      <p class="description">
+        سنة جديدة، وأمنيات جديدة، وذكريات أجمل.
+      </p>
+    </section>
+
+    <footer>
+      <div class="footer-heart">♥</div>
+      <h2>كل سنة وإنتِ بخير يا مريم</h2>
+      <p>بداية 2027... وحكاية جميلة مستمرة ❤️</p>
+      <span>DESIGNED WITH LOVE · 2026</span>
+    </footer>
+
+  </main>
+
+  <button class="up-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
